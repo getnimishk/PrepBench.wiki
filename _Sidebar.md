@@ -1,7 +1,10 @@
 ### [PrepBench Wiki](Home)
 
 **Understanding it**
+- [Philosophy](Philosophy)
 - [Architecture](Architecture)
+- [Readiness](Readiness)
+- [Design Review](Design-Review)
 - [Chart Sandbox](Chart-Sandbox)
 
 **Using it**
@@ -9,6 +12,7 @@
 - [Importing Content](Importing-Content)
 
 **Working on it**
+- [Product Review](Product-Review)
 - [Development Guide](Development-Guide)
 - [Troubleshooting](Troubleshooting)
 
