@@ -64,8 +64,9 @@ Twenty-four tables, grouped by the feature that owns them:
 | Subjects | `subjects` |
 | Questions | `questions` · `question_options` |
 | Exams | `exam_sessions` · `exam_answers` |
+| Review | `review_checks` |
 | Spaced repetition | `spaced_repetition` |
-| System design | `system_design_prompts` · `system_design_attempts` |
+| System design | `system_design_prompts` · `system_design_attempts` · `system_design_drafts` |
 | Design review | `design_reviews` · `design_options` · `design_review_attempts` |
 | Interview practice | `interview_questions` · `practice_recordings` · `recording_analyses` |
 | Roadmaps | `roadmaps` · `roadmap_phases` · `roadmap_topics` · `roadmap_resources` |
@@ -147,9 +148,10 @@ Route-level pages worth knowing:
 |---|---|
 | `/` | Home — resumable session, headline mock numbers, per-subject readiness, activity |
 | `/subjects/:id` | One subject: readiness with its evidence, and coverage across every format |
-| `/practice` · `/learn` · `/review` | The three hubs — a list of doors, not a dashboard |
+| `/practice` · `/learn` | Two hubs — a list of doors, not a dashboard |
+| `/review` | A bounded review session: the newest unread misses one at a time, then the timeline |
 | `/design-reviews` · `/design-reviews/:id` | The design review bank and one review |
-| `/dashboard` | The original analytics-style dashboard, still routed |
+| `/dashboard` · `/history` · `/system-design/history` | Redirects. The analytics-style dashboard and the two per-format history pages were deleted; the routes stay so old bookmarks land somewhere real |
 
 ## What CI enforces
 

@@ -1,6 +1,8 @@
 # Chart Sandbox
 
-At `/chart-sandbox`. A delivery simulator for people who have to **explain** agile metrics, not just read them.
+At `/chart-sandbox`, reachable directly or from the **Learning Lab** hub at `/lab`. It is the first of what the Learning Lab is built to hold — one simulation sandbox per domain of professional metrics, each teaching by the same loop (predict, manipulate, observe, explain). Agile Metrics is live; Databricks architecture and financial modelling are the next domains planned. Adding one is: a card in `LearningLabPage.tsx`, a rail entry in `navigation.ts`, a route in `App.tsx`, and the page itself.
+
+This page covers the Agile Metrics sandbox: a delivery simulator for people who have to **explain** agile metrics, not just read them.
 
 Most chart tutorials show you a picture and tell you what it means. The problem is that the picture was drawn to illustrate the lesson, so you learn to recognise a shape rather than to reason about a system. The sandbox inverts this: there is one executable model, all 27 views read from it, and you can only produce a shape by producing the conditions that cause it.
 
@@ -117,9 +119,15 @@ The partition decides only *where* work in progress sits. The total is the one t
 
 `frontend/src/services/learning/`. Read-only with respect to the model — it observes and teaches, never alters the simulation.
 
-**The loop:** Orient → Recognize → Commit → Act → Compare → Explain → Generalise.
+**The loop:** Recognize → Commit → Act → Compare → Explain → Generalise.
 
 You predict before you observe. The explanation is earned, not handed over.
+
+Orientation used to be a step of its own — a full-width card between the learner and the question, explaining what a sprint is and that the charts are plotted per sprint. It was the first thing a first-time visitor was made to read, and it is framing for reading the charts rather than for answering the question. It is now a disclosure *under* the prediction (*"New to this? What the sandbox is showing"*), offered until the learner has an attempt against that concept and then dropped: by then they have met it by doing.
+
+`ACT` is no longer tied to dismissing that card. The scenario is applied when the challenge arrives, so the sandbox is already running the thing the question is about.
+
+`COMPARE` and `EXPLAIN` are held on screen until the learner presses **Next**. The page used to swap the challenge out in the same tick the prediction was committed — the recommender moved, the panel's React key changed, and the result step was unmounted before anyone could read it. `ChartSandboxPage` now pins the challenge on screen from the moment an attempt is recorded.
 
 | Module | Holds |
 |---|---|
